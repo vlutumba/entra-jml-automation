@@ -1,0 +1,6 @@
+Action,UserPrincipalName,DisplayName,Department,JobTitle,ManagerUpn,AddGroups,RemoveGroups,UsageLocation
+Joiner,jdoe@contoso.onmicrosoft.com,Jordan Doe,Identity and Access Management,IAM Analyst,mwhite@contoso.onmicrosoft.com,IAM-Analysts;VPN-Users,,US
+Joiner,arivera@contoso.onmicrosoft.com,Ana Rivera,Infrastructure,Systems Engineer,mwhite@contoso.onmicrosoft.com,VPN-Users;Server-Admins,,US
+Mover,jsmith@contoso.onmicrosoft.com,Jamie Smith,Identity and Access Management,IAM Engineer,mwhite@contoso.onmicrosoft.com,IAM-Admins,IAM-Analysts,US
+Mover,pchen@contoso.onmicrosoft.com,Pat Chen,Service Desk,Service Desk Lead,mwhite@contoso.onmicrosoft.com,ServiceDesk-Leads;Password-Resetters,,US
+Leaver,olduser@contoso.onmicrosoft.com,Former Contractor,,,,,,US
